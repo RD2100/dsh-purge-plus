@@ -8,3 +8,36 @@ Thumbs.db
 dist/
 .env
 .env.*
+
+# --- security hardening addendum 2026-12-18: ignore secrets / local files / build artifacts ---
+# [key]
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa
+id_rsa.*
+id_ed25519
+id_ed25519.*
+# [local]
+local.properties
+*.local
+*.local.*
+settings.local.json
+# [os]
+desktop.ini
+# [build]
+build/
+out/
+target/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.gradle/
+.next/
+coverage/
+.pytest_cache/
+.mypy_cache/
